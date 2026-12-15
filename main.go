@@ -3,9 +3,8 @@ package main
 import "fmt"
 
 func main() {
-	var discount int
-	price := 1_250
-	const quantity = 3
-	total := price*quantity - discount
-	fmt.Printf("Итого: %d коп.\n", total)
+	var name string
+	fmt.Printf("Введите ваше имя:")
+	fmt.Scanln(&name)
+	fmt.Printf("Привет, %s!\n", name)
 }
