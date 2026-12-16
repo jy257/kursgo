@@ -3,8 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	var name string
-	fmt.Printf("Введите ваше имя:")
-	fmt.Scanln(&name)
-	fmt.Printf("Привет, %s!\n", name)
+	var e, cost int
+	fmt.Scan(&e, &cost)
+	fmt.Println(e - cost)
 }
