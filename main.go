@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	var e, cost int
-	fmt.Scan(&e, &cost)
-	fmt.Println(e - cost)
+	var a, b int
+	fmt.Scan(&a, &b)
+	fmt.Println(float64(a+b) / 2)
 }
